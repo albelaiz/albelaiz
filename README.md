@@ -32,7 +32,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,linux,bash,git,vim,vscode&theme=dark" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,go,linux,bash,git,vim,vscode&theme=dark" alt="tech stack" />
 
 </div>
 
@@ -50,13 +50,14 @@
 
 ## 🌟 Featured Projects
 
-### 📚 Foundations (C)
+### 📚 Foundations
 
 | Project | Description | Key Concepts |
 |:--------|:------------|:-------------|
 | [**libft**](https://github.com/albelaiz/42_libft) | Custom C library replicating standard functions | `memcpy` · `atoi` · `linked lists` · `memory management` |
 | [**get_next_line**](https://github.com/albelaiz/get_next_line-42) | Reads a line from a file descriptor dynamically | `static variables` · `buffered reading` · `memory allocation` |
 | [**ft_printf**](https://github.com/albelaiz/ft_printf_42) | Custom `printf` with format specifiers | `variadic functions` · `string formatting` · `%d/%s/%p/%x` |
+| [**piscine-go**](https://github.com/albelaiz/piscine-go) | Intensive Go bootcamp: exercises covering the language from the ground up | `Go` · `functions` · `slices & maps` · `pointers` · `recursion` · `algorithms` |
 
 ### ⚙️ Algorithms & Systems (C)
 
