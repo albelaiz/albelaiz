@@ -31,7 +31,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,go,linux,bash,git,vim,vscode&theme=dark" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=c,cpp,go,linux,bash,git,vim&theme=dark" alt="tech stack" />
 
 </div>
 
